@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luisa | Software Developer</title>
+    <link rel="stylesheet" href="../estilos/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-container">
+        <a href="#home" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>Luisa Guerra<span class="logo-bracket">/&gt;</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Inicio</a></li>
+          <li><a href="#about" class="nav-link">Acerca de</a></li>
+          <li><a href="#projects" class="nav-link">Projectos</a></li>
+          <li><a href="#contact" class="nav-link">Contacto</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ===== HERO / HOME ===== -->
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="hero-greeting">Hola, soy</p>
+        <h1 class="hero-name">Luisa Guerra</h1>
+        <h2 class="hero-title">
+          <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-description">
+          Soy estudiante de Desarrollo y Gestión de Software enfocada en el desarrollo Frontend y el diseño de interfaces.
+           Me apasiona crear experiencias web limpias, intuitivas y funcionales, combinando estructura, 
+           lógica y estética para construir productos digitales claros y atractivos.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Vista a mis Trabajos</a>
+          <a href="#contact" class="btn btn-outline">Mantener Contacto</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/luisa2212" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/luisa-guerra-477839383" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/luan_alien?igsh=MWU0czExNG8yMXc4NQ==" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-blob">
+          <div class="blob-code">
+            <pre><code><span class="code-keyword">const</span> <span class="code-var">developer</span> = {
+  <span class="code-prop">name</span>: <span class="code-str">"Luisa Guerra"</span>,
+  <span class="code-prop">role</span>: <span class="code-str">"Constante aprendizaje"</span>,
+  <span class="code-prop">skills</span>: [<span class="code-str">"JS"</span>, <span class="code-str">"Python"</span>, <span class="code-str">"Java"</span>, <span class="code-str">"React"</span>, 
+  <span class="code-str">"Vue"</span>],
+  <span class="code-prop">passion</span>: <span class="code-str">"Building things"</span>,
+  <span class="code-prop">status</span>: <span class="code-str">"Open to work 🚀"</span>
+};</code></pre>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-down" aria-label="Scroll down">
+        <i class="fas fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Quien soy</p>
+          <h2 class="section-title">Acerca de <span class="highlight">mí</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-image-wrapper reveal">
+            <div class="about-img-container">
+              <div class="about-img-placeholder">
+                <img src="../imagenes/imagen.jpg" alt="Luisa Guerra" style="width:100%;height:100%;object-fit:cover;border-radius:inherit;" />
+              </div>
+              <div class="about-badge badge-top">🎓 Estudiante de Desarrollo de Software</div>
+              <div class="about-badge badge-bottom">💻 Abierta a Oportunidades</div>
+            </div>
+          </div>
+          <div class="about-text reveal">
+            <p>
+              Hola! Soy <strong>Luisa Guerra</strong>, una estudiante de Desarrollo de Software con un fuerte interés en construir aplicaciones web modernas
+               y resolver problemas del mundo real a través del código.
+            </p>
+            <p>
+              Me gusta trabajar en todo el stack — desde crear interfaces de usuario limpias hasta diseñar sistemas backend eficientes.
+               Siempre estoy aprendiendo nuevas tecnologías y amo convertir ideas en productos completamente funcionales.
+            </p>
+            <p>
+              Cuando no estoy programando, me gusta viajar, la fotografía y pasar tiempo con mi familia. 
+              Estoy emocionada por las oportunidades que vienen y siempre abierta a conectar con otros desarrolladores y profesionales de la industria.
+            </p>
+            <a href="../imagenes/Luisa Guerra CV español.pdf" download class="btn btn-primary btn-sm">
+              <i class="fas fa-download"></i> Descargar CV
+            </a>
+          </div>
+        </div>
+
+        
+        <div class="skills-section reveal">
+          <h3 class="skills-title">Tech Stack</h3>
+          <div class="skills-grid">
+            <div class="skill-card">
+              <i class="fab fa-html5 skill-icon html"></i>
+              <span>HTML5</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-css3-alt skill-icon css"></i>
+              <span>CSS3</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-js-square skill-icon js"></i>
+              <span>JavaScript</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-python skill-icon python"></i>
+              <span>Python</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-java skill-icon java"></i>
+              <span>Java</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-react skill-icon react"></i>
+              <span>React</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-vuejs skill-icon vue"></i>
+              <span>Vue</span>
+            </div>
+            <div class="skill-card">
+              <i class="fab fa-git-alt skill-icon git"></i>
+              <span>Git</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">En que he trabajado</p>
+          <h2 class="section-title">Mis <span class="highlight">Projectos</span></h2>
+        </div>
+
+        <div class="projects-filter reveal">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="web">Web</button>
+          <button class="filter-btn" data-filter="app">App</button>
+          <button class="filter-btn" data-filter="other">Otro</button>
+        </div>
+
+        <div class="projects-grid">
+
+          <div class="project-card reveal" data-category="web">
+            <div class="card-header">
+              <div class="card-icons">
+                <i class="fas fa-folder card-folder"></i>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Sistema de Gestión de Supermercado Elda</h3>
+              <p class="card-desc">
+                Aplicación web con dos vistas: cajero y administrador. Permite registrar productos para la compra,
+                 generar facturas y llevar el control del inventario y la disponibilidad de productos en el supermercado.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="tech-tag">Vue.js</span>
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">Sqlite</span>
+            </div>
+          </div>
+
+
+          <div class="project-card reveal" data-category="app">
+            <div class="card-header">
+              <div class="card-icons">
+                <i class="fas fa-folder card-folder"></i>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Devtionary</h3>
+              <p class="card-desc">
+                Aplicación web educativa inspirada en la dinámica de aprendizaje de Duolingo, diseñada para aprender términos de programación de forma interactiva. 
+                Permite explorar conceptos técnicos y reforzar el aprendizaje mediante una experiencia simple y progresiva.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="tech-tag">Flutter</span>
+              <span class="tech-tag">Dart</span>
+              <span class="tech-tag">Firebase</span>
+            </div>
+          </div>
+
+          <div class="project-card reveal" data-category="web">
+            <div class="card-header">
+              <div class="card-icons">
+                <i class="fas fa-folder card-folder"></i>
+              </div>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Convenios</h3>
+              <p class="card-desc">
+                Aplicación web para la gestión de convenios entre instituciones.
+              </p>
+            </div>
+            <div class="card-footer">
+              <span class="tech-tag">Vue.js</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Dbeaver</span>
+            </div>
+          </div>
+
+              
+
+
+       
+
+       
+
+         
+
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-label">Hablemos</p>
+          <h2 class="section-title">Estemos en <span class="highlight">Contacto</span></h2>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="contact-intro">
+              Actualmente estoy buscando nuevas oportunidades para crecer y contribuir en proyectos emocionantes.
+               Si tienes una oportunidad o simplemente quieres conectar, no dudes en contactarme. ¡Estoy emocionada por escuchar de ti!
+            </p>
+            <div class="contact-details">
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">guerraluisa701@gmail.com</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                  <span class="contact-label">Locacion</span>
+                  <span class="contact-value">Disponible remotamente🌎 Presencial en PTY</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-circle-check"></i></div>
+                <div>
+                  <span class="contact-label">Estado</span>
+                  <span class="contact-value status-open">Abierta a nuevas oportunidades</span>
+                </div>
+              </div>
+            </div>
+            <div class="contact-socials">
+              <a href="https://github.com/luisa2212" class="social-link" aria-label="GitHub"><i class="fab fa-github"></i></a>
+              <a href="https://www.linkedin.com/in/luisa-guerra-477839383" class="social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+              <a href="https://www.instagram.com/luan_alien?igsh=MWU0czExNG8yMXc4NQ==" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <img src="../imagenes/Art Pixel GIF.gif" alt="Art Pixel GIF" style="max-width:100%;border-radius:12px;" />
+        </div>
+      </div>
+    </section>
+
+  
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-text">
+          Designed &amp; Built by <span class="highlight">Luisa Guerra</span> &nbsp;|&nbsp; 2026
+        </p>
+        <p class="footer-sub">Made with <span class="heart">♥</span> and lots of ☕</p>
+      </div>
+    </footer>
+
+    <script src="../funcionamiento/main.js"></script>
+  </body>
+</html>
